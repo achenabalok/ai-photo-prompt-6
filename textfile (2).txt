@@ -1,0 +1,68 @@
+{
+"subject": "Young woman with long, straight brunette hair and tanned skin, captured in a close-up outdoor shot. She is wearing a cream-colored crochet or fishnet bikini top over a solid beige lining. The anatomy is distinct with a very full, voluminous bust, showing deep cleavage and prominent forward projection natural to the pose. The skin texture is realistic with natural imperfections, subtle moles on the chest, and fine pores. She has a bright, engaging smile with visible white teeth. Her right hand is raised, holding a clear plastic iced coffee cup with the logo 'MALIBU FARM' printed in blue. She is sipping from a thin brown straw. Her fingernails are long with a French manicure (light tips).",
+"pose": "Selfie-style close-up perspective. The subject is facing the camera directly with her head slightly tilted. Her right arm is bent upward to hold the drink near her mouth, while the straw rests between her lips. Her gaze is directed straight at the lens. The posture emphasizes the upper torso and chest volume relative to the camera distance.",
+"environment": "A bright, sunny beach setting. The background features a vibrant blue sky filled with scattered white cumulus clouds. A horizon line of the ocean is visible in the distance, meeting a sandy beach area. The environment implies a warm, summer day at a coastal location.",
+"camera": "Close-up shot, simulating a selfie angle or arm's length photography. Focal length is slightly wide (24mm-35mm equivalent) capturing the subject from the chest up. The depth of field is moderate; the subject is sharp, while the background sky and beach are clearly visible but slightly less focused than the foreground. High fidelity to the original framing.",
+"lighting": "Bright, direct natural sunlight (hard lighting). Shadows are distinct, visible under the chin, nose, and casting downward from the bikini texture onto the skin. The lighting highlights the contours of the face, the gloss of the lips, and the volume of the chest. The sky provides a bright ambient fill.",
+"mood_and_expression": "Happy, carefree, and relaxed. The expression is a genuine, confident smile, conveying a sense of enjoyment on a summer vacation. The vibe is casual and inviting.",
+"style_and_realism": "Photorealistic, high-definition smartphone photography aesthetic. Sharp focus on facial features and the texture of the crochet bikini. Colors are vivid but natural. No artistic stylization; strictly realistic capture of the moment.",
+"colors_and_tone": "Natural and vibrant palette. Dominant colors include the deep blue of the sky, bright white clouds, warm tan skin tones, cream/beige of the bikini, and the dark brown liquid in the cup. High contrast due to bright sunlight.",
+"quality_and_technical_details": "4K resolution, sharp details. Texture of the fishnet/crochet fabric is clearly defined. The 'MALIBU FARM' text on the cup is legible. Grains of sand are stuck to the bottom exterior of the plastic cup, adding textural realism. Water condensation or texture on the plastic cup is visible.",
+"aspect_ratio_and_output": "3:4",
+"controlnet": {
+"pose_control": {
+"model_type": "OpenPose",
+"purpose": "Exact skeletal and pose lock",
+"constraints": [
+"preserve shoulder width",
+"preserve hip angle",
+"preserve spine curvature",
+"preserve limb placement",
+"lock hand position holding cup",
+"lock head tilt"
+],
+"recommended_weight": 1.0
+},
+"depth_control": {
+"model_type": "MiDaS",
+"purpose": "Depth, volume, and camera-to-body spatial lock",
+"constraints": [
+"preserve chest foreground dominance",
+"maintain distinct volume of cup relative to face",
+"prevent flat or compressed depth",
+"maintain clear torso-to-background separation"
+],
+"recommended_weight": 0.8
+}
+},
+"negative_prompt": {
+"forbidden_elements": [
+"anatomy normalization",
+"body proportion averaging",
+"smaller bust than reference",
+"reduced chest volume",
+"flattened or compressed breasts",
+"tightened, lifted, or artificially supported breasts",
+"slimmed torso",
+"aesthetic proportion correction",
+"beauty standard enforcement",
+"dataset-average female anatomy",
+"camera angles that reduce volume",
+"wide-angle distortion not in reference",
+"lens compression not in reference",
+"cropping that removes volume",
+"depth flattening",
+"beautification filters",
+"skin smoothing",
+"plastic skin",
+"airbrushed texture",
+"stylized realism",
+"editorial fashion proportions",
+"naturalization of prominent features",
+"missing cup",
+"missing straw",
+"missing logo on cup",
+"clean cup bottom (must have sand)"
+]
+}
+}
